@@ -1,5 +1,7 @@
 # Hackintosh, Gigabyte B760M Aorus Elite, Intel Core i9-13900K, AMD Radeon RX 6600
 
+<img width="2350" height="1392" alt="Overview" src="https://github.com/user-attachments/assets/61a90a60-db3b-42f4-b19f-8a621379d375" />
+
 # Basic Information
 
 **Latest working macOS**: macOS Sequoia (15.6.1)
